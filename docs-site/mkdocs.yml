@@ -1,8 +1,8 @@
 site_name: MCL
 site_description: Declare dashboards you can trust. A developer guide to the Microservice Composition Language and the Semantic View Controller.
-site_url: https://abdelrhman-rayis.github.io/mclpy/
-repo_url: https://github.com/Abdelrhman-Rayis/mclpy
-repo_name: Abdelrhman-Rayis/mclpy
+site_url: https://al-rayis.github.io/mclpy/
+repo_url: https://github.com/al-rayis/mclpy
+repo_name: al-rayis/mclpy
 copyright: MIT licensed. The GeoIoT ontology is part of the GeoIoT project (geoiot.org).
 docs_dir: docs
 
@@ -90,4 +90,4 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/Abdelrhman-Rayis/mclpy
+      link: https://github.com/al-rayis/mclpy

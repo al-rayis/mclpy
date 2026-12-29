@@ -9,7 +9,7 @@ This page gets you from nothing to a running, self-validating dashboard on your 
 ```bash
 python -m venv .venv
 source .venv/bin/activate          # on Windows: .venv\Scripts\activate
-pip install "mclpy[server] @ git+https://github.com/Abdelrhman-Rayis/mclpy"
+pip install "mclpy[server] @ git+https://github.com/al-rayis/mclpy"
 ```
 
 The core library needs only two small packages (`rdflib`, `jsonschema`). The `server` extra adds `fastapi` and `uvicorn` for the dashboard.

@@ -33,7 +33,7 @@ dev = ["pytest>=8.0", "httpx>=0.27", "fastapi>=0.110", "uvicorn>=0.29", "request
 mcl = "mclpy.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/Abdelrhman-Rayis/mclpy"
+Homepage = "https://github.com/al-rayis/mclpy"
 
 [tool.setuptools.packages.find]
 where = ["src"]

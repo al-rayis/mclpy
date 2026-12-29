@@ -35,7 +35,7 @@ Until the MCL/SVC paper has a published venue, cite the implementation and the f
 @software{mclpy,
   author = {Rayis, Abdelrhman},
   title  = {mclpy: the Microservice Composition Language for Python},
-  url    = {https://github.com/Abdelrhman-Rayis/mclpy},
+  url    = {https://github.com/al-rayis/mclpy},
   year   = {2026}
 }
 
@@ -47,4 +47,4 @@ Until the MCL/SVC paper has a published venue, cite the implementation and the f
 }
 ```
 
-Check the [repository](https://github.com/Abdelrhman-Rayis/mclpy) for the current citation once the paper appears.
+Check the [repository](https://github.com/al-rayis/mclpy) for the current citation once the paper appears.

@@ -3,7 +3,15 @@
 **The Microservice Composition Language (MCL) for Python: declare
 ontology-bound, validated data interfaces and run them.**
 
-📖 **New here? Read the wiki: <https://abdelrhman-rayis.github.io/mclpy/>** — a
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+[![Docs](https://img.shields.io/badge/docs-guide-0F766E)](https://al-rayis.github.io/mclpy/)
+
+![A river reading in the wrong unit is rejected instead of being drawn](docs-site/docs/assets/rejection.png)
+
+*A reading that breaks its declared rule is withheld, with the reason shown.*
+
+**New here? Read the guide: <https://al-rayis.github.io/mclpy/>** — a
 beginner-friendly guide that takes a developer with no semantic-web background
 from install to their own validated dashboard.
 
@@ -19,13 +27,12 @@ withheld from the view, never silently rendered.
 
 The language and pattern come from the PhD thesis *An Ontology-Driven
 Framework for Composable and Semantically Interoperable Geospatial Systems*
-(Keele University) and its reference implementation,
-[micromaps-framework](https://github.com/Abdelrhman-Rayis/micromaps-framework).
+(Keele University).
 
 ## Install
 
 ```bash
-pip install "mclpy[server] @ git+https://github.com/Abdelrhman-Rayis/mclpy"
+pip install "mclpy[server] @ git+https://github.com/al-rayis/mclpy"
 # or from a clone:
 pip install -e ".[server]"
 ```
@@ -144,3 +151,7 @@ pytest -q
 
 MIT. The bundled GeoIoT ontology is part of the GeoIoT project
 (geoiot.org).
+
+## Author
+
+[Abdelrhman Rayis](https://alrayis.com), PhD researcher in the School of Computing and Mathematics, Keele University.
