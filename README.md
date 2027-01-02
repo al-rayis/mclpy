@@ -1,5 +1,9 @@
 # mclpy
 
+> **2 January 2027, updates in progress**
+>
+> Next step: update the scripts in this repository, so they are easier for the supervision team to read.
+
 **The Microservice Composition Language (MCL) for Python: declare
 ontology-bound, validated data interfaces and run them.**
 
